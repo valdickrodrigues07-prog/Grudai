@@ -1,0 +1,13 @@
+GRUDAÍ - TERMOS DE USO
+Copyright (c) 2026 Valdick Rodrigues / Tech Teach
+
+O Grudaí é gratuito. Você pode instalar e usar em quantos computadores
+quiser, em casa, na escola ou no trabalho, e compartilhar o instalador
+original sem cobrar por isso.
+
+Não é permitido vender o Grudaí nem distribuir versões alteradas dele como
+se fossem originais. Isso não limita os direitos que as licenças dos
+componentes de terceiros dão a você (veja a pasta "licencas").
+
+O programa é fornecido como está, sem garantias. Na medida permitida pela
+lei, o autor não responde por danos causados pelo uso.
